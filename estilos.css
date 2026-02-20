@@ -1,0 +1,103 @@
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #eef1f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #2a2a2a;
+}
+
+
+h1{
+    margin-top: 60px;
+    font-size: 36px;
+    font-weight: 600;
+    color: #0f1c2e; 
+    letter-spacing: 1px;
+}
+
+
+h1::after{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 2px;
+    background: #9aa5b1; 
+    margin: 14px auto 0 auto;
+}
+
+
+section{
+    background-color: #ffffff;
+    width: 75%;
+    margin: 55px auto;
+    padding: 45px;
+    border-radius: 8px;
+    border-left: 6px solid #0f1c2e;
+}
+
+
+h2{
+    color: #0f1c2e;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+h3{
+    margin-top: 28px;
+    font-weight: 500;
+    color: #444;
+}
+
+
+table{
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 85%;
+    font-size: 15px;
+    background-color: #fcfbf9; 
+}
+
+th{
+    background-color: #2c2c2c; 
+    color: #ffffff;
+    padding: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+td{
+    padding: 12px;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2; 
+}
+
+
+.datos{
+    width: 85%;
+    margin: 0 auto;
+    padding: 18px;
+    background-color: #f4f6f9;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+
+.titulo-grafica{
+    margin-top: 35px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #0f1c2e;
+}
+
+img{
+    display: block;
+    margin: 25px auto;
+    width: 60%;
+    border-radius: 6px;
+}
+
+
